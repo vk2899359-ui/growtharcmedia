@@ -3397,6 +3397,133 @@ section[id], main[id], div[id] {
 }
 
 /* ==========================================================================
+   27b. CHECK US OUT — verifiable-trust block on the homepage
+   ========================================================================== */
+
+.proof-section {
+  padding-top: 90px;
+  padding-bottom: 90px;
+}
+
+.proof-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+  gap: 2rem;
+  align-items: start;
+}
+
+.proof-founder {
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  padding: 2rem;
+  border-radius: 28px;
+  border: 1px solid var(--border-light);
+  background: var(--bg-panel);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05);
+}
+
+.proof-founder-img {
+  width: 110px;
+  height: 110px;
+  flex: none;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  border: 3px solid var(--accent-yellow);
+}
+
+.proof-founder-name {
+  font-size: 1.4rem;
+  line-height: 1.2;
+  color: var(--text-black);
+}
+
+.proof-founder-role {
+  margin: 0.25rem 0 0.9rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.proof-founder-bio {
+  line-height: 1.65;
+  color: var(--text-dark);
+}
+
+.proof-founder-links,
+.proof-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.1rem;
+  margin-top: 1rem;
+}
+
+.proof-founder-links a,
+.proof-links a {
+  font-weight: 600;
+  color: var(--text-black);
+  text-decoration: underline;
+  text-decoration-color: var(--accent-pink);
+  text-underline-offset: 4px;
+  overflow-wrap: anywhere;
+}
+
+.proof-founder-links a:hover,
+.proof-links a:hover {
+  color: var(--accent-pink);
+}
+
+.proof-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.proof-card {
+  padding: 1.5rem;
+  border-radius: 22px;
+  border: 1px solid var(--border-light);
+  background: var(--bg-panel);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.04);
+}
+
+.proof-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 0.5rem;
+  color: var(--text-black);
+}
+
+.proof-card p {
+  line-height: 1.6;
+  color: var(--text-dark);
+}
+
+@media (max-width: 960px) {
+  .proof-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .proof-section {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+
+  .proof-founder {
+    flex-direction: column;
+    padding: 1.5rem;
+  }
+
+  .proof-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
    28. TESTIMONIALS
    Hidden until src/data/testimonials.js holds real, attributed quotes.
    ========================================================================== */
