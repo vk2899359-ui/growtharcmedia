@@ -1,6 +1,6 @@
 /* GrowthArc Media — client testimonials.
  *
- * DELIBERATELY EMPTY.
+ * KEEP EVERY ENTRY REAL.
  *
  * The previous site carried no testimonials anywhere — not on the clients
  * page, not on the homepage, not in any data file — so there were none to
@@ -31,7 +31,21 @@
  * invented ratings as a structured-data violation.
  */
 
-export const testimonials = [];
+export const testimonials = [
+  {
+    // Verbatim first sentence of a public Google review of the GrowthArc Media
+    // Business Profile (4 stars, posted 20 Jul 2026). The review continues,
+    // but only the complete sentence that was visible in the notification is
+    // used; add the rest once the full text is copied from the profile.
+    quote: 'Great experience working with GrowthArc Media.',
+    author: 'Superb Home Solutions',
+    role: 'Home services client',
+    company: 'Read the case study',
+    via: 'Google review, Jul 2026',
+    rating: 4,
+    caseStudy: '/work/superup-home-solution.html',
+  },
+];
 
 /** Average of the ratings actually given — null when there are none. */
 export function aggregateRating() {
