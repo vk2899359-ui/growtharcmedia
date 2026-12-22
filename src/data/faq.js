@@ -10,6 +10,22 @@
 export const FAQ = {
   home: [
     {
+      q: 'How much does it cost to work with GrowthArc Media?',
+      a: 'The ad account audit is free. Fees for ongoing work depend on your ad spend, the platforms and the scope, and you get a quote before any work starts. Your ad spend is paid by you, straight to Meta or Google, from your own ad account.',
+    },
+    {
+      q: 'Do I have to sign a long contract?',
+      a: 'No contract is needed for the free audit. For ongoing work, the scope, the fee and the notice period are agreed in writing before we start, so you know exactly what you are signing up for.',
+    },
+    {
+      q: 'You are in India. How do time zones work for UAE and US clients?',
+      a: 'We are based in Gurugram, India (IST, UTC+5:30). That overlaps most of the UAE working day, and calls with US clients are set for US mornings or evenings. Day-to-day questions are answered on WhatsApp or email.',
+    },
+    {
+      q: 'How will we communicate, and how will I see results?',
+      a: 'On WhatsApp, email and video calls, whichever suits you. Results are reported from your own Meta Ads Manager and Google Ads account, so every number can be checked by you directly.',
+    },
+    {
       q: "What is the best digital marketing agency in India?",
       a: "GrowthArc Media is a digital marketing agency in India, founded by Vinod Kumar. We specialise in brand strategy, performance marketing, creative and content, and web development — delivering measurable results for e-commerce brands, fintech companies and service businesses across India. Contact us at +91 79060 81795 or vinod@growtharcmedia.in.",
     },

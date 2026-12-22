@@ -83,6 +83,7 @@ function boot() {
   initTestimonials();
   initProofLightbox();
   initReelsSlider();
+  initQuickAudit();
   initLiveReels();
   initBlogFilter();
   initResilientVideo();
@@ -961,6 +962,38 @@ function initProofLightbox() {
    /api/reels (videos only, no profile header). If the API is not configured
    or fails, the built-in embeds stay as they are.
    -------------------------------------------------------------------------- */
+function initQuickAudit() {
+  const form = document.getElementById('quickAuditForm');
+  if (!form) return;
+  const note = form.querySelector('.quick-audit-note');
+  const btn = form.querySelector('button[type="submit"]');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const f = Object.fromEntries(new FormData(form).entries());
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    const message = `Free ad account audit request.\nWebsite: ${f.site || ''}\nAd account: ${f.ads || 'not given'}`;
+    const wa = `https://api.whatsapp.com/send?phone=917906081795&text=${encodeURIComponent(`Hi Vinod, I'm ${f.name}. ${message}`)}`;
+    btn.disabled = true;
+    try {
+      const res = await fetch('/api/enquiry', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name: f.name, email: f.email, website: f.website, service: 'Free Ad Account Audit', message, page: location.pathname }),
+      });
+      if (!res.ok) throw new Error(String(res.status));
+      form.reset();
+      note.innerHTML = `Thank you, your request is saved. For a faster reply, <a href="${wa}" target="_blank" rel="noopener">message Vinod on WhatsApp</a>.`;
+    } catch {
+      const opened = window.open(wa, '_blank', 'noopener');
+      note.innerHTML = opened
+        ? 'WhatsApp is opening with your request filled in. Press <strong>Send</strong> to finish.'
+        : `One last step: <a href="${wa}" target="_blank" rel="noopener">send your request on WhatsApp</a>.`;
+    } finally {
+      btn.disabled = false;
+    }
+  });
+}
+
 function initReelsSlider() {
   const grid = document.querySelector('#reels .reels-grid');
   if (!grid) return;

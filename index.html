@@ -294,6 +294,38 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "How much does it cost to work with GrowthArc Media?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The ad account audit is free. Fees for ongoing work depend on your ad spend, the platforms and the scope, and you get a quote before any work starts. Your ad spend is paid by you, straight to Meta or Google, from your own ad account."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I have to sign a long contract?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No contract is needed for the free audit. For ongoing work, the scope, the fee and the notice period are agreed in writing before we start, so you know exactly what you are signing up for."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "You are in India. How do time zones work for UAE and US clients?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We are based in Gurugram, India (IST, UTC+5:30). That overlaps most of the UAE working day, and calls with US clients are set for US mornings or evenings. Day-to-day questions are answered on WhatsApp or email."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How will we communicate, and how will I see results?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On WhatsApp, email and video calls, whichever suits you. Results are reported from your own Meta Ads Manager and Google Ads account, so every number can be checked by you directly."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "What is the best digital marketing agency in India?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -530,6 +562,7 @@
                   <i class="fas fa-arrow-right"></i>
                 </button>
                 <a href="#results" class="btn-secondary-action"><span>See Verified Results</span></a>
+                <a href="https://api.whatsapp.com/send?phone=917906081795&text=Hi%20Vinod%2C%20I%27d%20like%20to%20book%20a%20call%20about%20my%20ads." target="_blank" rel="noopener" class="btn-secondary-action"><i class="far fa-calendar-check"></i> <span>Book a Call</span></a>
               </div>
               <p class="hero-reassure"><i class="fas fa-check"></i> Free &nbsp;·&nbsp; No contract &nbsp;·&nbsp; Every number backed by an Ads Manager screenshot</p>
             </div>
@@ -678,20 +711,35 @@
 
           <p class="proof-footnote">USD at ₹92.31 = $1 (Dec 18, 2026). Case study screenshots taken Dec 22, 2026; the dates under each extra screenshot are the period it shows.</p>
 
-          <div class="audit-steps">
-            <h3 class="proof-more-heading">How the free ad account audit works</h3>
-            <ol class="audit-list">
-              <li><strong>Send a request.</strong> Use the form or WhatsApp and tell us which ad account you want checked: Meta Ads or Google Ads.</li>
-              <li><strong>We review the account.</strong> Spend, campaign setup, tracking and creatives, looking for wasted budget and what is worth scaling.</li>
-              <li><strong>You get the findings.</strong> The main fixes, explained in plain English. It is free and there is no contract.</li>
-            </ol>
+          <div class="how-audit-grid" id="free-audit">
+            <div class="how-work">
+              <h3 class="proof-more-heading">How I work</h3>
+              <ol class="audit-list">
+                <li><strong>Audit.</strong> I go through your Meta Ads or Google Ads account: spend, campaign setup, tracking and creatives. You get the main fixes in plain English, free.</li>
+                <li><strong>Launch.</strong> If you want to go ahead, I fix the tracking, rebuild the campaigns and launch new creatives, with the scope and fee agreed in writing first.</li>
+                <li><strong>Scale.</strong> Budget moves to what brings leads or sales at the cost you want, and you see every number in your own ad account.</li>
+              </ol>
+            </div>
+
+            <form class="quick-audit-form" id="quickAuditForm" novalidate>
+              <h3 class="quick-audit-title">Get your free ad account audit</h3>
+              <p class="quick-audit-sub">Two links and an email. No call needed to start.</p>
+              <label class="field-label" for="qaName">Your name</label>
+              <input id="qaName" name="name" required autocomplete="name" class="field-input" placeholder="Jane Smith" />
+              <label class="field-label" for="qaEmail">Work email</label>
+              <input id="qaEmail" name="email" type="email" required autocomplete="email" class="field-input" placeholder="jane@company.com" />
+              <label class="field-label" for="qaSite">Website</label>
+              <input id="qaSite" name="site" type="url" required class="field-input" placeholder="https://yourstore.com" />
+              <label class="field-label" for="qaAds">Ad account link or Facebook page</label>
+              <input id="qaAds" name="ads" class="field-input" placeholder="Meta Ads Manager or Google Ads link" />
+              <input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+              <button type="submit" class="btn-cta btn-large quick-audit-btn"><span>Request My Free Audit</span> <i class="fas fa-arrow-right"></i></button>
+              <p class="quick-audit-note" aria-live="polite"></p>
+            </form>
           </div>
 
-          <div class="text-center mt-40">
-            <button type="button" class="btn-cta btn-large open-modal-btn" data-service="Ad Account Audit">
-              <span>Get A Free Ad Account Audit</span>
-              <i class="fas fa-arrow-right"></i>
-            </button>
+          <div class="text-center mt-40 book-call-row">
+            <a href="https://api.whatsapp.com/send?phone=917906081795&text=Hi%20Vinod%2C%20I%27d%20like%20to%20book%20a%20call%20about%20my%20ads." target="_blank" rel="noopener" class="btn-secondary-action"><i class="far fa-calendar-check"></i> <span>Book a Call</span></a>
           </div>
         </div>
 
@@ -1207,6 +1255,34 @@
           <span class="section-label text-pink">(BUYER FAQ)</span>
           <h2 class="editorial-heading">Questions buyers actually ask.</h2>
           <div class="faq-list">
+            <details class="faq-item">
+              <summary>
+                <span>How much does it cost to work with GrowthArc Media?</span>
+                <span class="faq-marker" aria-hidden="true"></span>
+              </summary>
+              <p class="faq-answer">The ad account audit is free. Fees for ongoing work depend on your ad spend, the platforms and the scope, and you get a quote before any work starts. Your ad spend is paid by you, straight to Meta or Google, from your own ad account.</p>
+            </details>
+            <details class="faq-item">
+              <summary>
+                <span>Do I have to sign a long contract?</span>
+                <span class="faq-marker" aria-hidden="true"></span>
+              </summary>
+              <p class="faq-answer">No contract is needed for the free audit. For ongoing work, the scope, the fee and the notice period are agreed in writing before we start, so you know exactly what you are signing up for.</p>
+            </details>
+            <details class="faq-item">
+              <summary>
+                <span>You are in India. How do time zones work for UAE and US clients?</span>
+                <span class="faq-marker" aria-hidden="true"></span>
+              </summary>
+              <p class="faq-answer">We are based in Gurugram, India (IST, UTC+5:30). That overlaps most of the UAE working day, and calls with US clients are set for US mornings or evenings. Day-to-day questions are answered on WhatsApp or email.</p>
+            </details>
+            <details class="faq-item">
+              <summary>
+                <span>How will we communicate, and how will I see results?</span>
+                <span class="faq-marker" aria-hidden="true"></span>
+              </summary>
+              <p class="faq-answer">On WhatsApp, email and video calls, whichever suits you. Results are reported from your own Meta Ads Manager and Google Ads account, so every number can be checked by you directly.</p>
+            </details>
             <details class="faq-item">
               <summary>
                 <span>What is the best digital marketing agency in India?</span>
