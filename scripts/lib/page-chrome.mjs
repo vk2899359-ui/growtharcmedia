@@ -176,6 +176,7 @@ export function footer() {
             <h4 class="footer-col-title">Contact</h4>
             <p class="footer-contact-line">vinod@growtharcmedia.in</p>
             <p class="footer-contact-line">+91 79060 81795</p>
+            <p class="footer-contact-line footer-udyam">MSME (Udyam) registered · UDYAM-UK-12-0101488</p>
             <div class="footer-social-row mt-20">
               <a href="https://www.instagram.com/growtharcmedia.in/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
               <a href="https://www.linkedin.com/in/vinodkumar-calance" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
