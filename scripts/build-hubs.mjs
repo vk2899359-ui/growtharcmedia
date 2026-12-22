@@ -181,7 +181,7 @@ function hubSchema(hub, route) {
 
   // A city page says which city it serves; it does not claim an address there.
   // Gurugram is an office, so it carries the region too — Mumbai and Bengaluru
-  // are markets served from Gurugram and Goa, and nothing here pretends
+  // are markets served from Gurugram, and nothing here pretends
   // otherwise.
   if (hub.city) {
     service.areaServed = {

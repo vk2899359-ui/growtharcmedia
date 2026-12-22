@@ -46,12 +46,6 @@ export function organizationNode() {
         addressRegion: 'Haryana',
         addressCountry: 'IN',
       },
-      {
-        '@type': 'PostalAddress',
-        addressLocality: 'Panjim',
-        addressRegion: 'Goa',
-        addressCountry: 'IN',
-      },
     ],
     priceRange: '$$$',
     sameAs: [

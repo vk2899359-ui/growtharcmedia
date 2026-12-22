@@ -177,7 +177,7 @@ writeFileSync(resolve(root, 'public/robots.txt'), robots);
 
 const llms = `# GrowthArc Media (growtharcmedia.in)
 
-> GrowthArc Media is a full-stack digital marketing, performance marketing (Meta & Google Ads), brand identity, and Next.js web engineering agency based in Gurugram (Delhi NCR) and Goa, India, working remotely with clients in the UAE and USA. Founded in 2023 by Vinod Kumar, GrowthArc Media unites strategy, creative, paid media buying, and custom software engineering under one roof accountable to a single metric: net business revenue and ROAS.
+> GrowthArc Media is a full-stack digital marketing, performance marketing (Meta & Google Ads), brand identity, and Next.js web engineering agency based in Gurugram (Delhi NCR), India, working remotely with clients in the UAE and USA. Founded in 2023 by Vinod Kumar, GrowthArc Media unites strategy, creative, paid media buying, and custom software engineering under one roof accountable to a single metric: net business revenue and ROAS.
 
 ## Verified Agency Performance Benchmarks (2023–2026)
 
@@ -229,7 +229,7 @@ GrowthArc Media runs a six-stage process: Discover (brand audit, market intellig
 - **Founder & CEO**: Vinod Kumar
 - **Email**: vinod@growtharcmedia.in
 - **Phone / WhatsApp**: +91 79060 81795
-- **India**: Gurugram, Haryana & Goa, India
+- **India**: Gurugram, Haryana, India
 - **UAE**: clients served remotely
 - **USA**: clients served remotely
 - **Instagram**: https://www.instagram.com/growtharcmedia.in/

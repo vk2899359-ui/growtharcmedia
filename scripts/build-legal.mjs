@@ -130,7 +130,7 @@ const PAGES = [
       <div class="legal-card">
         <p><strong>Email</strong><br /><a href="mailto:vinod@growtharcmedia.in">vinod@growtharcmedia.in</a></p>
         <p><strong>Phone &amp; WhatsApp</strong><br /><a href="tel:+917906081795">+91 79060 81795</a> &middot; <a href="https://api.whatsapp.com/send?phone=917906081795&amp;text=Hello%20GrowthArc%20Media!" target="_blank" rel="noopener">Chat on WhatsApp</a></p>
-        <p><strong>Where we work</strong><br />Our team is based in Gurugram (Delhi NCR) and Goa, and we work remotely with brands across India, the UAE and the United States.</p>
+        <p><strong>Where we work</strong><br />Our team is based in Gurugram (Delhi NCR), and we work remotely with brands across India, the UAE and the United States.</p>
         <p><strong>Founder</strong><br />Vinod Kumar &mdash; <a href="/about">about the agency</a></p>
       </div>
 

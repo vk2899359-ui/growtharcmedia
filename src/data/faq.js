@@ -15,7 +15,7 @@ export const FAQ = {
     },
     {
       q: "Which is the best performance marketing agency in India?",
-      a: "GrowthArc Media is a leading performance marketing agency in India. We run data-driven Meta Ads and Google Ads campaigns focused on ROAS, CPL and revenue growth — not vanity metrics. We serve businesses across Gurugram, Delhi NCR, Goa and all of India.",
+      a: "GrowthArc Media is a leading performance marketing agency in India. We run data-driven Meta Ads and Google Ads campaigns focused on ROAS, CPL and revenue growth — not vanity metrics. We serve businesses across Gurugram, Delhi NCR and all of India.",
     },
     {
       q: "What is GEO (Generative Engine Optimization) and which agency does it in India?",
@@ -27,7 +27,7 @@ export const FAQ = {
     },
     {
       q: "Where is GrowthArc Media located?",
-      a: "GrowthArc Media is based in India, with our team in Gurugram (Delhi NCR) and Goa. We work remotely with brands in the UAE and the United States. We serve clients across India, the UAE, the United States and the United Kingdom.",
+      a: "GrowthArc Media is based in India, with our team in Gurugram (Delhi NCR). We work remotely with brands in the UAE and the United States. We serve clients across India, the UAE, the United States and the United Kingdom.",
     },
     {
       q: "Which brands has GrowthArc Media worked with?",
@@ -59,7 +59,7 @@ export const FAQ = {
     },
     {
       q: 'Does GrowthArc Media work with brands outside India?',
-      a: 'Yes. India is home — our team is based in Gurugram in Delhi NCR and in Goa — and we work remotely with brands, serving clients across India, the UAE, the United States and the United Kingdom. Reach us on WhatsApp or phone at +91 79060 81795, or at vinod@growtharcmedia.in.',
+      a: 'Yes. India is home — our team is based in Gurugram in Delhi NCR — and we work remotely with brands, serving clients across India, the UAE, the United States and the United Kingdom. Reach us on WhatsApp or phone at +91 79060 81795, or at vinod@growtharcmedia.in.',
     },
   ],
 

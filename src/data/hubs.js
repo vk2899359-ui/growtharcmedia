@@ -9,8 +9,8 @@
  *   1. Every brand named is one the agency has published as a client, and
  *      every case-study link resolves to a page that exists in /work/.
  *   2. The city pages say plainly where the agency is and is not. Gurugram
- *      and Goa are offices; Mumbai and Bengaluru are markets served from
- *      them. Neither of those two pages claims an address, and neither emits
+ *      is the office; Mumbai and Bengaluru are markets served from
+ *      it. Neither of those two pages claims an address, and neither emits
  *      LocalBusiness schema — a local listing for an office that does not
  *      exist is the one SEO shortcut that can cost a brand its Google
  *      Business Profile.
@@ -283,9 +283,9 @@ export const hubs = [
       },
       {
         label: '(BEYOND NCR)',
-        heading: 'A second Indian hub in Goa, and clients in the UAE and US.',
+        heading: 'Run from Gurugram, with clients in the UAE and US.',
         body: [
-          'The agency also has a team in Goa, and works remotely with clients across the UAE, United States and United Kingdom. Pan-India and international accounts are run from the same team on the same reporting, so a brand scaling out of NCR does not change agency to do it.',
+          'The agency also works remotely with clients across the UAE, United States and United Kingdom. Pan-India and international accounts are run from the same team on the same reporting, so a brand scaling out of NCR does not change agency to do it.',
         ],
       },
     ],
@@ -314,7 +314,7 @@ export const hubs = [
       },
       {
         q: 'Do you only work with NCR brands?',
-        a: 'No. We run pan-India accounts from here, with a team in Goa as well, and work remotely with clients across the UAE, United States and United Kingdom.',
+        a: 'No. We run pan-India accounts from here, and work remotely with clients across the UAE, United States and United Kingdom.',
       },
     ],
   },
@@ -325,7 +325,7 @@ export const hubs = [
     nav: 'Mumbai',
     title: 'Digital Marketing Agency for Mumbai Brands | GrowthArc Media',
     description:
-      'Digital marketing and performance agency serving Mumbai D2C, retail and financial brands from our Gurugram and Goa hubs. Meta and Google Ads, SEO, GEO and Next.js builds.',
+      'Digital marketing and performance agency serving Mumbai D2C, retail and financial brands from our Gurugram base. Meta and Google Ads, SEO, GEO and Next.js builds.',
     h1: 'Digital Marketing & Performance Agency for Mumbai Brands',
     label: '(LOCATION)',
     display: 'MUMBAI',
@@ -333,7 +333,7 @@ export const hubs = [
     city: 'Mumbai',
     region: 'Maharashtra',
     lede:
-      'Straight answer first: GrowthArc Media does not have a Mumbai office. We run Mumbai accounts from our Gurugram (Delhi NCR) and Panjim (Goa) hubs, and we would rather say so than put a coworking address on a page and call it a presence.',
+      'Straight answer first: GrowthArc Media does not have a Mumbai office. We run Mumbai accounts from our Gurugram (Delhi NCR) base, and we would rather say so than put a coworking address on a page and call it a presence.',
     stats: [
       { value: '5.8x', label: 'Average blended ROAS delivered' },
       { value: '94%', label: 'Client retention rate' },
@@ -375,7 +375,7 @@ export const hubs = [
     faqs: [
       {
         q: 'Does GrowthArc Media have an office in Mumbai?',
-        a: 'No. Our Indian offices are in Gurugram (Delhi NCR) and Panjim, Goa, and Mumbai accounts are run from there. We say so plainly because a listed address we do not occupy would be the first thing a prospective client could catch us out on.',
+        a: 'No. Our office is in Gurugram (Delhi NCR), and Mumbai accounts are run from there. We say so plainly because a listed address we do not occupy would be the first thing a prospective client could catch us out on.',
       },
       {
         q: 'Can you handle shoots and events in Mumbai?',
@@ -402,7 +402,7 @@ export const hubs = [
     nav: 'Bengaluru',
     title: 'Digital Marketing Agency for Bengaluru Brands | GrowthArc Media',
     description:
-      'Digital marketing, performance and Next.js engineering for Bengaluru D2C, SaaS and fintech brands — run from our Gurugram and Goa hubs. SEO, GEO, Meta and Google Ads.',
+      'Digital marketing, performance and Next.js engineering for Bengaluru D2C, SaaS and fintech brands — run from our Gurugram base. SEO, GEO, Meta and Google Ads.',
     h1: 'Digital Marketing & Growth Agency for Bengaluru Brands',
     label: '(LOCATION)',
     display: 'BENGALURU',
@@ -410,7 +410,7 @@ export const hubs = [
     city: 'Bengaluru',
     region: 'Karnataka',
     lede:
-      'As with Mumbai: GrowthArc Media has no Bengaluru office. Bengaluru accounts run from our Gurugram (Delhi NCR) and Panjim (Goa) hubs. What Bengaluru brands tend to want from an agency is the engineering half anyway — and that is the half most agencies subcontract.',
+      'As with Mumbai: GrowthArc Media has no Bengaluru office. Bengaluru accounts run from our Gurugram (Delhi NCR) base. What Bengaluru brands tend to want from an agency is the engineering half anyway — and that is the half most agencies subcontract.',
     stats: [
       { value: '99/100', label: 'Google Lighthouse speed score' },
       { value: '<0.8s', label: 'Average engineered page load' },
@@ -452,7 +452,7 @@ export const hubs = [
     faqs: [
       {
         q: 'Does GrowthArc Media have a Bengaluru office?',
-        a: 'No. Our team is based in Gurugram (Delhi NCR) and Goa; Bengaluru accounts are run remotely from there, and we also work with international clients remotely.',
+        a: 'No. Our team is based in Gurugram (Delhi NCR); Bengaluru accounts are run remotely from there, and we also work with international clients remotely.',
       },
       {
         q: 'Do you work with B2B SaaS as well as D2C?',
