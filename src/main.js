@@ -81,6 +81,7 @@ window.addEventListener('orientationchange', queueFrame, { passive: true });
 
 function boot() {
   initTestimonials();
+  initProofLightbox();
   initBlogFilter();
   initResilientVideo();
   initHeaderBehavior();
@@ -926,6 +927,27 @@ function initTestimonials() {
     .join('');
 
   section.classList.remove('hidden');
+}
+
+/* --------------------------------------------------------------------------
+   Results screenshots: click to view full size. Esc or a click closes it.
+   -------------------------------------------------------------------------- */
+function initProofLightbox() {
+  const box = document.getElementById('proofLightbox');
+  if (!box) return;
+  const img = box.querySelector('img');
+  const close = () => { box.hidden = true; img.removeAttribute('src'); document.body.style.overflow = ''; };
+  document.querySelectorAll('[data-proof-src]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      img.src = btn.dataset.proofSrc;
+      img.alt = btn.querySelector('img')?.alt || '';
+      box.hidden = false;
+      document.body.style.overflow = 'hidden';
+      box.querySelector('.proof-lightbox-close').focus();
+    });
+  });
+  box.addEventListener('click', close);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !box.hidden) close(); });
 }
 
 /* --------------------------------------------------------------------------

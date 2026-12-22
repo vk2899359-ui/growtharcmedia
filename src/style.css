@@ -3658,3 +3658,125 @@ a.testimonial-company:hover {
     columns: 1;
   }
 }
+
+/* ==========================================================================
+   VERIFIED RESULTS, CAREER AND REELS (home page)
+   ========================================================================== */
+.proof-section, .career-section, .reels-section { padding-top: 110px; padding-bottom: 110px; }
+
+.proof-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem;
+}
+.proof-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 24px;
+  border: 1px solid var(--border-light);
+  background: var(--bg-panel);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.04);
+  overflow: hidden;
+}
+.proof-shot {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--border-light);
+  background: var(--bg-secondary);
+  cursor: zoom-in;
+}
+.proof-shot img { display: block; width: 100%; height: auto; }
+.proof-shot:focus-visible { outline: 3px solid var(--accent-pink); outline-offset: -3px; }
+.proof-body { padding: 1.6rem 1.75rem 1.9rem; display: flex; flex-direction: column; gap: 0.9rem; }
+.proof-tag {
+  align-self: flex-start;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: var(--accent-pink);
+}
+.proof-title { font-size: clamp(1.3rem, 2vw, 1.6rem); font-weight: 800; line-height: 1.2; color: var(--text-black); }
+.proof-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.proof-stats li { border-top: 2px solid var(--text-black); padding-top: 0.5rem; display: flex; flex-direction: column; }
+.proof-stats b { font-size: clamp(1.3rem, 2.2vw, 1.75rem); font-weight: 800; line-height: 1.1; color: var(--text-black); }
+.proof-stats span { font-size: 0.85rem; color: var(--text-muted); line-height: 1.35; }
+.proof-note { font-size: 0.98rem; color: var(--text-muted); line-height: 1.6; margin: 0; }
+.proof-footnote { text-align: center; font-size: 0.85rem; color: var(--text-muted); margin-top: 1.5rem; }
+
+.proof-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(9, 9, 11, 0.9);
+  cursor: zoom-out;
+}
+.proof-lightbox[hidden] { display: none; }
+.proof-lightbox img { max-width: 100%; max-height: 100%; border-radius: 12px; background: #fff; }
+.proof-lightbox-close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 0;
+  background: #fff;
+  color: var(--text-black);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.career-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+.career-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 150px;
+  padding: 1.75rem 1.25rem;
+  border-radius: 24px;
+  border: 1px solid var(--border-light);
+  background: var(--bg-panel);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.04);
+  text-align: center;
+}
+.career-name { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.02em; color: var(--text-black); }
+.career-role { font-size: 0.82rem; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; color: var(--text-muted); }
+
+.reels-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  align-items: start;
+}
+.reels-grid .instagram-media { min-width: 0 !important; width: 100% !important; margin: 0 !important; }
+
+@media (max-width: 900px) {
+  .proof-grid, .reels-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 600px) {
+  .proof-section, .career-section, .reels-section { padding-top: 70px; padding-bottom: 70px; }
+  .proof-body { padding: 1.25rem; }
+  .proof-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .career-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .career-name { font-size: 1.15rem; }
+}
