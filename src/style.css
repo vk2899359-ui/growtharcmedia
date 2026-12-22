@@ -3860,3 +3860,7 @@ a.testimonial-company:hover {
 .reels-prev { left: -14px; }
 .reels-next { right: -14px; }
 @media (max-width: 640px) { #reels .reel-slide { flex-basis: 72vw; } .reels-nav { display: none; } }
+
+.hero-reassure { margin-top: 1rem; font-size: 0.92rem; color: var(--text-muted); font-weight: 600; }
+.hero-reassure i { color: var(--accent-green); margin-right: 0.35rem; }
+.proof-ticker span { white-space: nowrap; }

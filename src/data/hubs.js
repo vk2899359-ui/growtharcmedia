@@ -49,7 +49,7 @@ export const hubs = [
         bullets: [
           'Meta Ads and Google Shopping built on catalogue and audience structure, not boosted posts',
           'Creative testing at 15–30 new assets a month, UGC and studio side by side',
-          'Headless and custom Next.js storefronts — 99/100 Lighthouse, under 0.8s load',
+          'Headless and custom Next.js storefronts',
           'Conversion rate optimisation on the product and checkout path',
           'Retention: email, WhatsApp and repeat-purchase funnels',
           'Multi-touch attribution so the reporting is not platform-reported revenue alone',
@@ -57,7 +57,7 @@ export const hubs = [
       },
       {
         label: '(THE ENGINEERING PART)',
-        heading: '+180% mobile conversion rate came from the storefront, not the ads.',
+        heading: 'Part of the conversion rate comes from the storefront, not the ads.',
         body: [
           'Most Indian D2C traffic is mobile, on a connection that punishes every unused kilobyte. A template storefront carrying four analytics scripts and a slider library will quietly tax every rupee of media you spend against it.',
           'Because the team that buys your media and the team that ships your code are the same team, a drop in conversion rate gets diagnosed in a day instead of being argued between an agency and a developer for a fortnight.',
@@ -110,7 +110,6 @@ export const hubs = [
     stats: [
       { value: '2', label: 'Jewellery brands scaled end to end' },
       { value: '2.12x', label: 'ROAS on a jewellery Meta campaign' },
-      { value: '3.8x', label: 'Brand recall lift across identity work' },
     ],
     sections: [
       {
@@ -183,7 +182,6 @@ export const hubs = [
     stats: [
       { value: '1', label: 'Fintech platform built and scaled' },
       { value: '₹4.04', label: 'Best cost per lead for a funding advisory client' },
-      { value: '99/100', label: 'Lighthouse score on engineered platforms' },
     ],
     sections: [
       {
@@ -336,8 +334,6 @@ export const hubs = [
       'Straight answer first: GrowthArc Media does not have a Mumbai office. We run Mumbai accounts from our Gurugram (Delhi NCR) base, and we would rather say so than put a coworking address on a page and call it a presence.',
     stats: [
       { value: '2.12x', label: 'ROAS on a jewellery Meta campaign' },
-      { value: '94%', label: 'Client retention rate' },
-      { value: '9', label: 'Industries scaled' },
     ],
     sections: [
       {
@@ -391,7 +387,7 @@ export const hubs = [
       },
       {
         q: 'How do reviews and reporting work remotely?',
-        a: 'Shared live dashboards, a weekly written read on what changed and why, and a monthly or quarterly call. Our client retention rate is 94%, which is the honest measure of whether that cadence is working.',
+        a: 'Shared live dashboards, a weekly written read on what changed and why, and a monthly or quarterly call.',
       },
     ],
   },
@@ -412,9 +408,6 @@ export const hubs = [
     lede:
       'As with Mumbai: GrowthArc Media has no Bengaluru office. Bengaluru accounts run from our Gurugram (Delhi NCR) base. What Bengaluru brands tend to want from an agency is the engineering half anyway — and that is the half most agencies subcontract.',
     stats: [
-      { value: '99/100', label: 'Google Lighthouse speed score' },
-      { value: '<0.8s', label: 'Average engineered page load' },
-      { value: '+180%', label: 'Mobile conversion rate increase' },
     ],
     sections: [
       {
@@ -460,7 +453,7 @@ export const hubs = [
       },
       {
         q: 'Is the engineering in-house or subcontracted?',
-        a: 'In-house. Next.js, React, Vite and headless commerce are built by our own team — 99/100 Google Lighthouse, under 0.8s average load, +180% mobile conversion rate increase. It is also why conversion-tracking questions get a real answer rather than a forwarded email.',
+        a: 'In-house. Next.js, React, Vite and headless commerce are built by our own team. It is also why conversion-tracking questions get a real answer rather than a forwarded email.',
       },
       {
         q: 'Can you fix attribution that disagrees with our backend?',

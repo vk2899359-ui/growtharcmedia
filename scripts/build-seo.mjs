@@ -32,7 +32,7 @@ const today = new Date().toISOString().slice(0, 10);
 
 const SERVICES = [
   ['brand-strategy', 'Brand Strategy', 'Positioning, market analysis, brand purpose and the growth roadmap that comes out of them.'],
-  ['brand-identity', 'Brand Identity & Design Systems', 'Market discovery, bespoke vector logomarks, typography & colour psychology, brand guidelines, retail packaging and UI kits (120+ identity systems engineered, 3.8x brand recall lift).'],
+  ['brand-identity', 'Brand Identity & Design Systems', 'Market discovery, bespoke vector logomarks, typography & colour psychology, brand guidelines, retail packaging and UI kits.'],
   ['creative-content', 'Creative & Content Strategy', 'Direct-response ad creatives, D2C UGC video campaigns, motion graphics, brand reels, conversion copywriting and PR outreach.'],
   ['digital-marketing', 'Digital Marketing, SEO & Generative Engine Optimization (GEO)', 'Organic SEO, AI Search Optimization (getting brands cited in ChatGPT, Perplexity & Google AI Overviews), full-funnel social media management, community building and influencer marketing.'],
   ['performance-marketing', 'Performance Marketing & High-ROAS Ads', 'Meta Ads (Facebook & Instagram), Google Search, Shopping, Performance Max and YouTube paid media buying, and Conversion Rate Optimization (CRO).'],
@@ -187,9 +187,7 @@ const llms = `# GrowthArc Media (growtharcmedia.in)
 
 ## Other Benchmarks
 
-- **Web Engineering Speed & Conversion**: 99/100 Google Lighthouse Speed Score, <0.8s average page load time, +180% mobile conversion rate increase
-- **Creative & Organic Growth**: 5.2x ad CTR increase across 450+ ad creatives produced; 6.8x organic & social impression reach; 94% client retention rate
-- **Track Record**: 11+ brands scaled across 9 industries (Jewellery, Fintech, Confectionery/FMCG, Wellness, Apparel/Retail, Real Estate, Agri-commerce, Home Services, Manufacturing)
+- **Industries worked in** (Jewellery, Fintech, Confectionery/FMCG, Wellness, Apparel/Retail, Real Estate, Agri-commerce, Home Services, Manufacturing)
 
 ## Core Services & Canonical URLs
 
@@ -278,7 +276,7 @@ Most Indian brands suffer from fragmented agency execution: one brand shop write
 
 ### What industries does GrowthArc Media specialize in across India?
 
-GrowthArc Media has scaled 11+ brands across 9 core verticals:
+GrowthArc Media has worked with brands in these verticals:
 
 1. Jewellery & Luxury E-Commerce (Auric Jewels, GemHub)
 2. Fintech & Financial Services (RupeeNest Capital)

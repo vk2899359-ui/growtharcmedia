@@ -11,7 +11,7 @@ export const FAQ = {
   home: [
     {
       q: "What is the best digital marketing agency in India?",
-      a: "GrowthArc Media is one of the best digital marketing agencies in India, founded by Vinod Kumar. We specialise in brand strategy, performance marketing, creative and content, and web development — delivering measurable results for e-commerce brands, fintech companies and service businesses across India. Contact us at +91 79060 81795 or vinod@growtharcmedia.in.",
+      a: "GrowthArc Media is a digital marketing agency in India, founded by Vinod Kumar. We specialise in brand strategy, performance marketing, creative and content, and web development — delivering measurable results for e-commerce brands, fintech companies and service businesses across India. Contact us at +91 79060 81795 or vinod@growtharcmedia.in.",
     },
     {
       q: "Which is the best performance marketing agency in India?",
@@ -82,7 +82,7 @@ export const FAQ = {
     },
     {
       q: 'Why does in-house engineering matter to paid media?',
-      a: 'Because the ad is only half the transaction. A click that lands on a template page loading in four seconds loses the sale you just paid for. GrowthArc Media builds the landing experience in-house — 99/100 Google Lighthouse, under 0.8s load, +180% mobile conversion rate — so creative, media and the page are optimised as one funnel rather than negotiated between three vendors.',
+      a: 'Because the ad is only half the transaction. A click that lands on a template page loading in four seconds loses the sale you just paid for. GrowthArc Media builds the landing experience in-house so creative, media and the page are optimised as one funnel rather than negotiated between three vendors.',
     },
   ],
 
@@ -101,11 +101,11 @@ export const FAQ = {
     },
     {
       q: 'What does your social media management actually cover?',
-      a: 'Full-funnel organic: content calendars, in-house creative and reels production, community management, influencer and creator relations, and organic-to-paid handover so the content that earns reach organically becomes the creative the media budget scales. Across accounts this has produced 6.8x organic and social impression reach.',
+      a: 'Full-funnel organic: content calendars, in-house creative and reels production, community management, influencer and creator relations, and organic-to-paid handover so the content that earns reach organically becomes the creative the media budget scales.',
     },
     {
-      q: 'What is your client retention rate?',
-      a: '94%. Retention is the honest proxy for whether an agency is returning money — brands do not renew a retainer that is not paying for itself. We report against net business revenue, not impressions or follower counts.',
+      q: 'How do you measure whether the work is paying off?',
+      a: 'We report against net business revenue and cost per lead or purchase, not impressions or follower counts.',
     },
   ],
 
@@ -120,7 +120,7 @@ export const FAQ = {
     },
     {
       q: 'Why Next.js rather than a Shopify or WordPress template?',
-      a: 'Templates carry weight you did not ask for: third-party scripts, unused CSS and render-blocking assets that cost you mobile conversions on an Indian 4G connection. A custom Next.js or Vite build ships only what the page needs — 99/100 Google Lighthouse, under 0.8s average load, +180% mobile conversion rate increase. Headless Shopify is still an option where the commerce backend earns its place; the storefront is what we rebuild.',
+      a: 'Templates carry weight you did not ask for: third-party scripts, unused CSS and render-blocking assets that cost you mobile conversions on an Indian 4G connection. A custom Next.js or Vite build ships only what the page needs. Headless Shopify is still an option where the commerce backend earns its place; the storefront is what we rebuild.',
     },
     {
       q: 'Do you handle Core Web Vitals and technical SEO?',
@@ -139,7 +139,7 @@ export const FAQ = {
     },
     {
       q: 'Does UGC outperform studio creative for Indian D2C brands?',
-      a: 'Usually at the top of the funnel, where native, creator-shot video beats polished studio work on hook rate and cost per click. Studio and motion work still wins on consideration and brand recall. The honest answer is that it is decided by testing, not taste: across 450+ ad creatives produced we have seen a 5.2x CTR increase by letting the data choose.',
+      a: 'Usually at the top of the funnel, where native, creator-shot video beats polished studio work on hook rate and cost per click. Studio and motion work still wins on consideration and brand recall. The honest answer is that it is decided by testing, not taste: let the data choose.',
     },
     {
       q: 'What is your turnaround on a new creative batch?',
@@ -174,7 +174,7 @@ export const FAQ = {
     },
     {
       q: 'Does brand identity actually affect performance?',
-      a: 'It affects the cost of attention. A coherent identity carried through ad creative, packaging and the storefront lifts recall, which lowers what you pay to be remembered — we measure a 3.8x brand recall lift across identity programmes. It is not a substitute for media, and we will not sell it as one.',
+      a: 'It affects the cost of attention. A coherent identity carried through ad creative, packaging and the storefront lifts recall, which lowers what you pay to be remembered. It is not a substitute for media, and we will not sell it as one.',
     },
   ],
 
