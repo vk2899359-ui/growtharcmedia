@@ -3833,3 +3833,30 @@ a.testimonial-company:hover {
 @media (max-width: 768px) {
   .proof-more-grid { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Founder card */
+.founder-card { display: flex; gap: 1.75rem; align-items: center; max-width: 760px; margin: 0 auto 2.5rem; padding: 1.5rem 1.75rem; background: var(--bg-panel); border: 1px solid var(--border-light); border-radius: 24px; box-shadow: 0 10px 25px rgba(0,0,0,0.04); }
+.founder-photo { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+.founder-name { font-size: 1.4rem; margin: 0 0 0.25rem; color: var(--text-black); }
+.founder-role { margin: 0 0 0.6rem; font-weight: 700; color: var(--accent-pink); font-size: 0.9rem; }
+.founder-bio { margin: 0 0 0.75rem; color: var(--text-muted); line-height: 1.55; }
+.founder-link { font-weight: 700; color: var(--text-dark); text-decoration: underline; }
+@media (max-width: 640px) { .founder-card { flex-direction: column; text-align: center; } }
+
+/* Audit steps */
+.audit-steps { max-width: 760px; margin: 0 auto; }
+.audit-list { counter-reset: step; list-style: none; padding: 0; margin: 0; display: grid; gap: 1rem; }
+.audit-list li { counter-increment: step; position: relative; padding: 1.1rem 1.25rem 1.1rem 4rem; background: var(--bg-panel); border: 1px solid var(--border-light); border-radius: 16px; color: var(--text-muted); line-height: 1.55; }
+.audit-list li::before { content: counter(step); position: absolute; left: 1.1rem; top: 1rem; width: 2rem; height: 2rem; border-radius: 50%; background: var(--accent-pink); color: #fff; font-weight: 800; display: grid; place-items: center; }
+.audit-list li strong { color: var(--text-dark); }
+
+/* Reels slider: videos only, Instagram header and likes cropped out */
+.reels-slider { position: relative; }
+#reels .reels-grid { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; padding: 4px 4px 12px; scrollbar-width: thin; }
+#reels .reel-slide { position: relative; flex: 0 0 260px; aspect-ratio: 9 / 16; overflow: hidden; border-radius: 20px; background: #000; scroll-snap-align: start; box-shadow: 0 12px 30px rgba(0,0,0,0.12); margin: 0; }
+#reels .reel-slide iframe { position: absolute; top: -54px; left: -21.12%; width: 142.25%; height: calc(100% + 420px); border: 0; }
+#reels .reel-card video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; aspect-ratio: auto; border-radius: 0; }
+.reels-nav { position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; width: 46px; height: 46px; border-radius: 50%; border: 1px solid var(--border-light); background: var(--bg-panel); color: var(--text-black); box-shadow: 0 6px 18px rgba(0,0,0,0.12); cursor: pointer; display: grid; place-items: center; }
+.reels-prev { left: -14px; }
+.reels-next { right: -14px; }
+@media (max-width: 640px) { #reels .reel-slide { flex-basis: 72vw; } .reels-nav { display: none; } }

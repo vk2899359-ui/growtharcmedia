@@ -78,7 +78,7 @@ export const FAQ = {
     },
     {
       q: 'Which paid channels do you buy?',
-      a: 'Meta Ads (Facebook and Instagram), Google Search and Shopping, Performance Max, YouTube, TikTok and LinkedIn, plus programmatic media buying — paired with conversion rate optimisation and A/B testing on the landing experience, and multi-touch attribution so the reporting is not platform-reported revenue alone.',
+      a: 'Meta Ads (Facebook and Instagram), Google Search and Shopping, Performance Max and YouTube — paired with conversion rate optimisation and A/B testing on the landing experience, and multi-touch attribution so the reporting is not platform-reported revenue alone.',
     },
     {
       q: 'Why does in-house engineering matter to paid media?',
@@ -147,7 +147,7 @@ export const FAQ = {
     },
     {
       q: 'What creative formats do you produce?',
-      a: 'Direct-response static and video ads, D2C UGC and creator video campaigns, motion graphics, brand reels, product and lifestyle shoots, conversion copywriting and PR outreach — built to the placement specs of Meta, Google, YouTube and TikTok rather than resized after the fact.',
+      a: 'Direct-response static and video ads, D2C UGC and creator video campaigns, motion graphics, brand reels, product and lifestyle shoots, conversion copywriting and PR outreach — built to the placement specs of Meta, Google and YouTube rather than resized after the fact.',
     },
     {
       q: 'How is creative tied to performance?',

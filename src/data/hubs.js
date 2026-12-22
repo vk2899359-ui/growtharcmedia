@@ -478,7 +478,7 @@ export const hubs = [
 export const SERVICE_LINKS = {
   'performance-marketing': {
     name: 'Performance Marketing',
-    line: 'Meta Ads, Google Search and Shopping, YouTube, TikTok and LinkedIn, plus CRO.',
+    line: 'Meta Ads, Google Search and Shopping, YouTube, plus CRO.',
   },
   'digital-marketing': {
     name: 'Digital Marketing, SEO & GEO',

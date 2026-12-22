@@ -82,6 +82,7 @@ window.addEventListener('orientationchange', queueFrame, { passive: true });
 function boot() {
   initTestimonials();
   initProofLightbox();
+  initReelsSlider();
   initLiveReels();
   initBlogFilter();
   initResilientVideo();
@@ -736,7 +737,11 @@ function initEnquiryModal() {
           body: JSON.stringify({ ...data, page: location.pathname }),
         });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        showSuccess(defaultSuccess);
+        const waNow = `https://api.whatsapp.com/send?phone=917906081795&text=${encodeURIComponent(`Hi Vinod, I just sent an enquiry on growtharcmedia.in. I'm ${data.name || ''}.`)}`;
+        showSuccess(
+          `Thank you! Your enquiry is saved. ` +
+          `Want a faster reply? <a href="${waNow}" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:600">Message him on WhatsApp</a>.`
+        );
       } catch {
         const text =
           `Hello GrowthArc Media! I am ${data.name || ''}.
@@ -956,6 +961,14 @@ function initProofLightbox() {
    /api/reels (videos only, no profile header). If the API is not configured
    or fails, the built-in embeds stay as they are.
    -------------------------------------------------------------------------- */
+function initReelsSlider() {
+  const grid = document.querySelector('#reels .reels-grid');
+  if (!grid) return;
+  const step = () => (grid.querySelector('.reel-slide')?.offsetWidth || 260) + 20;
+  document.querySelector('#reels .reels-prev')?.addEventListener('click', () => grid.scrollBy({ left: -step(), behavior: 'smooth' }));
+  document.querySelector('#reels .reels-next')?.addEventListener('click', () => grid.scrollBy({ left: step(), behavior: 'smooth' }));
+}
+
 async function initLiveReels() {
   const grid = document.querySelector('#reels .reels-grid');
   if (!grid) return;
@@ -972,7 +985,7 @@ async function initLiveReels() {
       const link = safeUrl(reel.link);
       if (!video || !link) continue;
       const card = document.createElement('figure');
-      card.className = 'reel-card';
+      card.className = 'reel-slide reel-card';
       const v = document.createElement('video');
       v.src = video;
       const poster = safeUrl(reel.poster);
@@ -982,13 +995,7 @@ async function initLiveReels() {
       v.playsInline = true;
       v.preload = 'none';
       v.setAttribute('loop', '');
-      const a = document.createElement('a');
-      a.href = link;
-      a.target = '_blank';
-      a.rel = 'noopener';
-      a.className = 'reel-link';
-      a.textContent = 'Watch on Instagram';
-      card.append(v, a);
+      card.append(v);
       grid.append(card);
     }
   } catch {

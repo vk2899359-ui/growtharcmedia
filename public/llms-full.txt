@@ -21,7 +21,7 @@
 - [Brand Identity & Design Systems](https://growtharcmedia.in/services/brand-identity.html): Market discovery, bespoke vector logomarks, typography & colour psychology, brand guidelines, retail packaging and UI kits (120+ identity systems engineered, 3.8x brand recall lift).
 - [Creative & Content Strategy](https://growtharcmedia.in/services/creative-content.html): Direct-response ad creatives, D2C UGC video campaigns, motion graphics, brand reels, conversion copywriting and PR outreach.
 - [Digital Marketing, SEO & Generative Engine Optimization (GEO)](https://growtharcmedia.in/services/digital-marketing.html): Organic SEO, AI Search Optimization (getting brands cited in ChatGPT, Perplexity & Google AI Overviews), full-funnel social media management, community building and influencer marketing.
-- [Performance Marketing & High-ROAS Ads](https://growtharcmedia.in/services/performance-marketing.html): Meta Ads (Facebook & Instagram), Google Search, Shopping, Performance Max, YouTube, TikTok & LinkedIn paid media buying, and Conversion Rate Optimization (CRO).
+- [Performance Marketing & High-ROAS Ads](https://growtharcmedia.in/services/performance-marketing.html): Meta Ads (Facebook & Instagram), Google Search, Shopping, Performance Max and YouTube paid media buying, and Conversion Rate Optimization (CRO).
 - [Web Development & E-Commerce Engineering](https://growtharcmedia.in/services/web-development.html): Custom Next.js, React, Vite, headless Shopify/e-commerce platforms, sub-second landing pages, UI/UX prototyping and API/automation integrations.
 - [Client Portfolio & Case Studies](https://growtharcmedia.in/work.html): Verified results for Auric Jewels, GemHub, Kisaansay, Superup Home Solution, Kabeer Confectionery, Veda Club, Akiso, RupeeNest Capital.
 - [About GrowthArc Media & Founder Vinod Kumar](https://growtharcmedia.in/about): Agency origin story, operating principles, and leadership.
@@ -185,7 +185,7 @@ For a D2C brand we recommend at least ₹2 to ₹3 lakh per month of media on a 
 
 **Which paid channels do you buy?**
 
-Meta Ads (Facebook and Instagram), Google Search and Shopping, Performance Max, YouTube, TikTok and LinkedIn, plus programmatic media buying — paired with conversion rate optimisation and A/B testing on the landing experience, and multi-touch attribution so the reporting is not platform-reported revenue alone.
+Meta Ads (Facebook and Instagram), Google Search and Shopping, Performance Max and YouTube — paired with conversion rate optimisation and A/B testing on the landing experience, and multi-touch attribution so the reporting is not platform-reported revenue alone.
 
 **Why does in-house engineering matter to paid media?**
 
@@ -251,7 +251,7 @@ Five to seven working days for a tested batch from brief to delivery, faster for
 
 **What creative formats do you produce?**
 
-Direct-response static and video ads, D2C UGC and creator video campaigns, motion graphics, brand reels, product and lifestyle shoots, conversion copywriting and PR outreach — built to the placement specs of Meta, Google, YouTube and TikTok rather than resized after the fact.
+Direct-response static and video ads, D2C UGC and creator video campaigns, motion graphics, brand reels, product and lifestyle shoots, conversion copywriting and PR outreach — built to the placement specs of Meta, Google and YouTube rather than resized after the fact.
 
 **How is creative tied to performance?**
 

@@ -47,7 +47,7 @@ const SERVICES = {
     name: 'Performance Marketing',
     label: 'Performance Marketing & Paid Media',
     description:
-      'Meta Ads, Google Search, Shopping, Performance Max, YouTube, TikTok and LinkedIn paid media buying with conversion rate optimisation, engineered for blended ROAS.',
+      'Meta Ads, Google Search, Shopping, Performance Max and YouTube paid media buying with conversion rate optimisation, engineered for blended ROAS.',
     serviceType: 'Performance Marketing',
   },
   'digital-marketing': {

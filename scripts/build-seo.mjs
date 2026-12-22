@@ -35,7 +35,7 @@ const SERVICES = [
   ['brand-identity', 'Brand Identity & Design Systems', 'Market discovery, bespoke vector logomarks, typography & colour psychology, brand guidelines, retail packaging and UI kits (120+ identity systems engineered, 3.8x brand recall lift).'],
   ['creative-content', 'Creative & Content Strategy', 'Direct-response ad creatives, D2C UGC video campaigns, motion graphics, brand reels, conversion copywriting and PR outreach.'],
   ['digital-marketing', 'Digital Marketing, SEO & Generative Engine Optimization (GEO)', 'Organic SEO, AI Search Optimization (getting brands cited in ChatGPT, Perplexity & Google AI Overviews), full-funnel social media management, community building and influencer marketing.'],
-  ['performance-marketing', 'Performance Marketing & High-ROAS Ads', 'Meta Ads (Facebook & Instagram), Google Search, Shopping, Performance Max, YouTube, TikTok & LinkedIn paid media buying, and Conversion Rate Optimization (CRO).'],
+  ['performance-marketing', 'Performance Marketing & High-ROAS Ads', 'Meta Ads (Facebook & Instagram), Google Search, Shopping, Performance Max and YouTube paid media buying, and Conversion Rate Optimization (CRO).'],
   ['web-development', 'Web Development & E-Commerce Engineering', 'Custom Next.js, React, Vite, headless Shopify/e-commerce platforms, sub-second landing pages, UI/UX prototyping and API/automation integrations.'],
 ];
 
