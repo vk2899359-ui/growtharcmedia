@@ -3780,3 +3780,44 @@ a.testimonial-company:hover {
   .career-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
   .career-name { font-size: 1.15rem; }
 }
+
+/* Hero offer, proof and actions */
+.hero-display-heading { font-size: clamp(3rem, 6.2vw, 6.4rem); }
+@media (min-width: 1024px) {
+  .hero-section { padding-top: 120px; }
+  .hero-display-heading .word-group { display: inline-block; margin-right: 0.25em; }
+  .hero-display-heading .hero-market-line { display: inline-flex; }
+}
+.hero-proof {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  list-style: none;
+  margin: 1.25rem 0 0;
+  padding: 0;
+}
+.hero-proof li {
+  padding: 0.5rem 0.9rem;
+  border-radius: 50px;
+  border: 1px solid var(--border-light);
+  background: var(--bg-panel);
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+.hero-proof b { color: var(--text-black); font-weight: 800; }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 0.9rem; align-items: center; margin: 1.5rem 0 0.5rem; }
+.hero-actions .btn-secondary-action { padding: 18px 30px; }
+
+/* Live reels from /api/reels */
+.reels-grid-live { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.reel-card { margin: 0; display: flex; flex-direction: column; gap: 0.6rem; }
+.reel-card video {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  object-fit: cover;
+  border-radius: 20px;
+  background: var(--bg-dark-contrast);
+}
+.reel-link { font-size: 0.9rem; font-weight: 700; color: var(--text-black); text-align: center; }
+.reel-link:hover { color: var(--accent-pink); }
+@media (max-width: 900px) { .reels-grid-live { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

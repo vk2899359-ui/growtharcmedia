@@ -82,6 +82,7 @@ window.addEventListener('orientationchange', queueFrame, { passive: true });
 function boot() {
   initTestimonials();
   initProofLightbox();
+  initLiveReels();
   initBlogFilter();
   initResilientVideo();
   initHeaderBehavior();
@@ -948,6 +949,51 @@ function initProofLightbox() {
   });
   box.addEventListener('click', close);
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !box.hidden) close(); });
+}
+
+/* --------------------------------------------------------------------------
+   Instagram reels: replaces the built-in embeds with the latest reels from
+   /api/reels (videos only, no profile header). If the API is not configured
+   or fails, the built-in embeds stay as they are.
+   -------------------------------------------------------------------------- */
+async function initLiveReels() {
+  const grid = document.querySelector('#reels .reels-grid');
+  if (!grid) return;
+  try {
+    const r = await fetch('/api/reels');
+    if (!r.ok) return;
+    const { reels } = await r.json();
+    if (!Array.isArray(reels) || reels.length === 0) return;
+    const safeUrl = (u) => (typeof u === 'string' && /^https:\/\//.test(u) ? u : '');
+    grid.textContent = '';
+    grid.classList.add('reels-grid-live');
+    for (const reel of reels) {
+      const video = safeUrl(reel.video);
+      const link = safeUrl(reel.link);
+      if (!video || !link) continue;
+      const card = document.createElement('figure');
+      card.className = 'reel-card';
+      const v = document.createElement('video');
+      v.src = video;
+      const poster = safeUrl(reel.poster);
+      if (poster) v.poster = poster;
+      v.controls = true;
+      v.muted = true;
+      v.playsInline = true;
+      v.preload = 'none';
+      v.setAttribute('loop', '');
+      const a = document.createElement('a');
+      a.href = link;
+      a.target = '_blank';
+      a.rel = 'noopener';
+      a.className = 'reel-link';
+      a.textContent = 'Watch on Instagram';
+      card.append(v, a);
+      grid.append(card);
+    }
+  } catch {
+    /* keep the built-in embeds */
+  }
 }
 
 /* --------------------------------------------------------------------------
