@@ -33,7 +33,7 @@ export function organizationNode() {
       sameAs: ['https://www.linkedin.com/in/vinodkumar-calance'],
     },
     description:
-      'GrowthArc Media is an integrated digital marketing, performance marketing (5.8x average ROAS), brand identity, and Next.js web engineering agency in India.',
+      'GrowthArc Media is an integrated digital marketing, performance marketing, brand identity, and Next.js web engineering agency in India.',
     areaServed: [
       { '@type': 'Country', name: 'India' },
       { '@type': 'Country', name: 'United Arab Emirates' },

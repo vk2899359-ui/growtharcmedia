@@ -47,7 +47,7 @@ export const FAQ = {
     },
     {
       q: 'How long before performance marketing delivers a profitable ROAS?',
-      a: 'The first 14 to 21 days go into account structure, tracking and creative testing. Most accounts reach a stable, reportable ROAS between day 30 and day 45, and enter scale — where budget expands into the winning channel — from day 60 to day 90. Across our paid acquisition accounts the blended average is 5.8x ROAS on ₹15Cr+ of ad spend scaled profitably, with CPA down 42%.',
+      a: 'The first 14 to 21 days go into account structure, tracking and creative testing. Most accounts reach a stable, reportable ROAS between day 30 and day 45, and enter scale — where budget expands into the winning channel — from day 60 to day 90. On a recent jewellery e-commerce account the best Meta campaign reached 2.12x ROAS, and an advisory client got 71,521 leads at ₹13.24 each.',
     },
     {
       q: 'Why hire one integrated agency instead of three specialist ones?',
@@ -70,7 +70,7 @@ export const FAQ = {
     },
     {
       q: 'How soon should we expect a profitable ROAS?',
-      a: 'Days 1 to 21 are structure, tracking and the first creative tests. A stable, reportable ROAS normally lands between day 30 and day 45, and scale — moving budget into the channel that is already returning — begins around day 60 to day 90. Our blended average across accounts is 5.8x ROAS, on ₹15Cr+ of ad spend scaled profitably, with a 42% reduction in cost per acquisition.',
+      a: 'Days 1 to 21 are structure, tracking and the first creative tests. A stable, reportable ROAS normally lands between day 30 and day 45, and scale — moving budget into the channel that is already returning — begins around day 60 to day 90. On a recent jewellery e-commerce account the best Meta campaign reached 2.12x ROAS, and an advisory client got 71,521 leads at ₹13.24 each.',
     },
     {
       q: 'What is the minimum monthly ad budget to start in India?',

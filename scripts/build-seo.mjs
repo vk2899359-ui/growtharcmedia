@@ -179,11 +179,14 @@ const llms = `# GrowthArc Media (growtharcmedia.in)
 
 > GrowthArc Media is a full-stack digital marketing, performance marketing (Meta & Google Ads), brand identity, and Next.js web engineering agency based in Gurugram (Delhi NCR), India, working remotely with clients in the UAE and USA. Founded in 2023 by Vinod Kumar, GrowthArc Media unites strategy, creative, paid media buying, and custom software engineering under one roof accountable to a single metric: net business revenue and ROAS.
 
-## Verified Agency Performance Benchmarks (2023–2026)
+## Verified Results (Ads Manager and Google Ads screenshots on the home page)
 
-- **Average Blended ROAS Delivered**: 5.8x across paid acquisition accounts
-- **Total Profitably Scaled Ad Spend**: ₹15 Crore+ ($1.8M+ USD)
-- **Average Cost Per Acquisition (CPA) Reduction**: -42% through creative testing and Next.js CRO
+- **Meta lead generation**: 71,521 leads at ₹13.24 ($0.14) each for a business advisory client, Oct 2025 – Dec 2026
+- **Meta e-commerce**: 2.12x ROAS on the best campaign for a jewellery D2C store, Oct – Dec 2026
+- **Google Ads**: 1,196 conversions at ₹122 ($1.32) each for a jewellery brand, all time
+
+## Other Benchmarks
+
 - **Web Engineering Speed & Conversion**: 99/100 Google Lighthouse Speed Score, <0.8s average page load time, +180% mobile conversion rate increase
 - **Creative & Organic Growth**: 5.2x ad CTR increase across 450+ ad creatives produced; 6.8x organic & social impression reach; 94% client retention rate
 - **Track Record**: 11+ brands scaled across 9 industries (Jewellery, Fintech, Confectionery/FMCG, Wellness, Apparel/Retail, Real Estate, Agri-commerce, Home Services, Manufacturing)

@@ -26,16 +26,16 @@ export const hubs = [
     nav: 'D2C & E-Commerce',
     title: 'D2C & E-Commerce Marketing Agency in India | GrowthArc Media',
     description:
-      'D2C growth agency in India running Meta and Google Ads, UGC creative and sub-second Next.js storefronts. 5.8x blended ROAS on ₹15Cr+ of ad spend across 11+ brands.',
+      'D2C growth agency in India running Meta and Google Ads, UGC creative and sub-second Next.js storefronts. Verified results include 2.12x ROAS on jewellery sales and 71,521 leads at ₹13.24 each.',
     h1: 'D2C & E-Commerce Growth Agency in India',
     label: '(INDUSTRY FOCUS)',
     display: 'D2C &<br>E-COMMERCE',
     lede:
       'Scaling a direct-to-consumer brand in India is not a media problem or a creative problem or a website problem. It is all three at once, and the cost of treating them separately shows up as a rising CPA. GrowthArc Media runs them as one engine.',
     stats: [
-      { value: '5.8x', label: 'Average blended ROAS delivered' },
-      { value: '₹15Cr+', label: 'Ad spend scaled profitably' },
-      { value: '-42%', label: 'Reduction in cost per acquisition' },
+      { value: '2.12x', label: 'ROAS on a jewellery Meta campaign' },
+      { value: '71,521', label: 'Leads at ₹13.24 each on one account' },
+      { value: '1,196', label: 'Google Ads conversions on one account' },
     ],
     sections: [
       {
@@ -82,7 +82,7 @@ export const hubs = [
       },
       {
         q: 'How long until the ROAS is profitable?',
-        a: 'Structure, tracking and the first creative tests take 14 to 21 days. A stable, reportable ROAS normally lands between day 30 and day 45, and scale begins around day 60 to 90. Our blended average across accounts is 5.8x on ₹15Cr+ of spend, with CPA down 42%.',
+        a: 'Structure, tracking and the first creative tests take 14 to 21 days. A stable, reportable ROAS normally lands between day 30 and day 45, and scale begins around day 60 to 90. On a recent jewellery account the best Meta campaign reached 2.12x ROAS.',
       },
       {
         q: 'Do you rebuild the storefront or work with what we have?',
@@ -109,7 +109,7 @@ export const hubs = [
       'Jewellery is the category where the creative has to be beautiful and the numbers still have to work. It is also where GrowthArc Media started — the first clients came from jewellery and e-commerce, and the discipline the category demands shaped how the agency runs everything else.',
     stats: [
       { value: '2', label: 'Jewellery brands scaled end to end' },
-      { value: '5.8x', label: 'Average blended ROAS delivered' },
+      { value: '2.12x', label: 'ROAS on a jewellery Meta campaign' },
       { value: '3.8x', label: 'Brand recall lift across identity work' },
     ],
     sections: [
@@ -151,7 +151,7 @@ export const hubs = [
       },
       {
         q: 'What ROAS is realistic for a jewellery brand?',
-        a: 'Blended 3x to 6x is a realistic band for an established catalogue with a working storefront, and it depends heavily on average order value and repeat rate. Our blended average across all paid accounts is 5.8x. Anyone quoting you a guaranteed figure before seeing your margins and your product page is quoting a sales target, not a forecast.',
+        a: 'Blended 3x to 6x is a realistic band for an established catalogue with a working storefront, and it depends heavily on average order value and repeat rate. Our best jewellery Meta campaign this year reached 2.12x. Anyone quoting you a guaranteed figure before seeing your margins and your product page is quoting a sales target, not a forecast.',
       },
       {
         q: 'Do you handle both online and showroom demand?',
@@ -182,7 +182,7 @@ export const hubs = [
       'Fintech does not have a traffic problem. It has a qualification problem. A thousand cheap leads that never clear KYC cost more than a hundred that do, and the ad platform will happily optimise toward the former because that is what you told it to count.',
     stats: [
       { value: '1', label: 'Fintech platform built and scaled' },
-      { value: '-42%', label: 'Reduction in cost per acquisition' },
+      { value: '₹4.04', label: 'Best cost per lead for a funding advisory client' },
       { value: '99/100', label: 'Lighthouse score on engineered platforms' },
     ],
     sections: [
@@ -249,7 +249,7 @@ export const hubs = [
     nav: 'Gurugram & Delhi NCR',
     title: 'Performance Marketing Agency in Gurugram & Delhi NCR | GrowthArc Media',
     description:
-      'Performance marketing agency in Gurugram and Delhi NCR. Meta and Google Ads, creative production and Next.js engineering from our Gurugram base. 5.8x average ROAS.',
+      'Performance marketing agency in Gurugram and Delhi NCR. Meta and Google Ads, creative production and Next.js engineering from our Gurugram base. 71,521 leads at ₹13.24 each on one account.',
     h1: 'Performance Marketing Agency in Gurugram & Delhi NCR',
     label: '(LOCATION)',
     display: 'GURUGRAM<br>& DELHI NCR',
@@ -259,8 +259,8 @@ export const hubs = [
     lede:
       'Gurugram is home. GrowthArc Media runs from Gurugram in Delhi NCR, which means a client in Gurugram, Delhi, Noida or Faridabad gets the one thing remote retainers cannot offer: the media buyer, the creative lead and the engineer in a room with you when the numbers need explaining.',
     stats: [
-      { value: '5.8x', label: 'Average blended ROAS delivered' },
-      { value: '₹15Cr+', label: 'Ad spend scaled profitably' },
+      { value: '2.12x', label: 'ROAS on a jewellery Meta campaign' },
+      { value: '71,521', label: 'Leads at ₹13.24 each on one account' },
       { value: '2023', label: 'Operating from NCR since' },
     ],
     sections: [
@@ -335,7 +335,7 @@ export const hubs = [
     lede:
       'Straight answer first: GrowthArc Media does not have a Mumbai office. We run Mumbai accounts from our Gurugram (Delhi NCR) base, and we would rather say so than put a coworking address on a page and call it a presence.',
     stats: [
-      { value: '5.8x', label: 'Average blended ROAS delivered' },
+      { value: '2.12x', label: 'ROAS on a jewellery Meta campaign' },
       { value: '94%', label: 'Client retention rate' },
       { value: '9', label: 'Industries scaled' },
     ],
