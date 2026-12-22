@@ -3821,3 +3821,15 @@ a.testimonial-company:hover {
 .reel-link { font-size: 0.9rem; font-weight: 700; color: var(--text-black); text-align: center; }
 .reel-link:hover { color: var(--accent-pink); }
 @media (max-width: 900px) { .reels-grid-live { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* More proof gallery */
+.proof-more-heading { text-align: center; font-size: clamp(1.3rem, 2.2vw, 1.75rem); margin: 3.5rem 0 1.5rem; }
+.proof-more-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
+.proof-more-card { margin: 0; background: var(--bg-panel); border: 1px solid var(--border-light); border-radius: 20px; box-shadow: 0 10px 25px rgba(0, 0, 0, 0.04); overflow: hidden; display: flex; flex-direction: column; }
+.proof-more-card .proof-shot { border-radius: 0; }
+.proof-more-card figcaption { padding: 1rem 1.25rem 1.25rem; font-size: 0.95rem; line-height: 1.5; color: var(--text-muted); }
+.proof-more-card figcaption strong { color: var(--text-dark); }
+.proof-more-card:last-child:nth-child(odd) { grid-column: 1 / -1; max-width: 760px; justify-self: center; width: 100%; }
+@media (max-width: 768px) {
+  .proof-more-grid { grid-template-columns: minmax(0, 1fr); }
+}
